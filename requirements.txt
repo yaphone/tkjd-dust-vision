@@ -1,0 +1,3 @@
+# Install CUDA-enabled PyTorch first on Windows (RTX 3060):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+ultralytics>=8.3.0

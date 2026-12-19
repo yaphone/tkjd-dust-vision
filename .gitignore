@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# YOLO training outputs & weights
+runs/
+*.pt
+*.onnx
+*.engine
+
+# Dataset caches
+data/**/*.cache
+data_field/**/*.cache
+data_field/candidates/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+/data
+/data_field
+/fielddata
