@@ -17,6 +17,8 @@ runs/
 data/**/*.cache
 data_field/**/*.cache
 data_field/candidates/
+data_field_v2/**/*.cache
+data_field_v2/new_candidates/
 
 # IDE & OS
 .vscode/
@@ -26,3 +28,4 @@ Thumbs.db
 /data
 /data_field
 /fielddata
+/data_field_v2
